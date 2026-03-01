@@ -60,7 +60,17 @@ Add `-f` / `--overwrite`:
 python converter.py "C:\path\to\videos_folder" -o "C:\path\to\mp3_output" -f
 ```
 
-### 3. Notes
+### 3. GUI (simple)
+
+Run the Tkinter GUI:
+
+```bash
+python gui.py
+```
+
+Use the buttons to pick an input file or folder and an optional output file/folder.
+
+### 4. Notes
 
 - Only `.mp4` files are processed.
 - Files without an audio track are skipped with an error message.
